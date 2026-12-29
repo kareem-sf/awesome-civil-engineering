@@ -455,6 +455,7 @@
 - [HCSS HeavyBid](https://www.hcss.com/products/construction-estimating-software/) - Estimating and bidding for heavy civil construction.
 - [RSMeans Data](https://www.rsmeans.com/) - Construction cost database for estimating.
 - [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/) - Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale.
+- [OpenQTO](https://github.com/kareem-sf/openqto) - Offline deterministic quantity take-off engine for AutoCAD (DWG/DXF), construction PDFs, and OpenBIM (IFC2x3/4/4.3) exporting live-formula Excel workbooks with visual proofs (Source-Available, PolyForm Noncommercial 1.0.0).
 </details>
 
 <details>

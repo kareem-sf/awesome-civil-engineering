@@ -1925,6 +1925,11 @@
           "name": "Vynoriq PlanMark",
           "url": "https://vynoriq.com/tools/planmark/",
           "description": "Free, open-source browser tool to mark up PDF drawings and take off length, area and count at scale."
+        },
+        {
+          "name": "OpenQTO",
+          "url": "https://github.com/kareem-sf/openqto",
+          "description": "Offline deterministic quantity take-off engine for AutoCAD (DWG/DXF), construction PDFs, and OpenBIM (IFC2x3/4/4.3) exporting live-formula Excel workbooks with visual proofs (Source-Available, PolyForm Noncommercial 1.0.0)."
         }
       ]
     },
